@@ -1,3 +1,4 @@
 {
-  "resourcesTemplate": ""
+  "resourcesTemplate": "https://eugene9451.blob.core.windows.net/task-artifacts/task5/exported-template.json?sv=2025-07-05&se=2026-12-31T08%3A52%3A26Z&sr=b&sp=r&sig=pyF8z9x%2BuV0SRubK0LxDRxcA6IU9Sz1tJ6meqRrRSDk%3D",
+  "sourceRegion": "eastus"
 }
