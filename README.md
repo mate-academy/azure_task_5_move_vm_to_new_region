@@ -42,7 +42,7 @@ In this task, you will need to work with the infrastructure from the previous ta
     
     - use any other Azure region as a target region. Select a region where your VM size is available and your subscription has enough quota. 
 
-    - Make sure that all resources are moved to the new resource group, called `mate-azure-task-5`. To do that, create the target resource group before any other steps and adjust the configuration of each resource in the Azure Resource Mover before initiating the Prepare stage. 
+    - Make sure that all resources are moved to the new resource group, called `mate-azure-task-5`. To do that, create the target resource group before any other steps and adjust the configuration of each resource in the Azure Resource Mover before initiating the Prepare stage.
 
     - after you moved the resources, check if your web app is still available on the Internet 
 
