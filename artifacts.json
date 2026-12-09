@@ -1,3 +1,4 @@
 {
-  "resourcesTemplate": ""
+  "sourceRegion": "denmarkeast",
+  "resourcesTemplate": "https://mateartifactsly1wbfxr.blob.core.windows.net/task-artifacts/task5/exported-template.json?sv=2025-07-05&se=2027-01-08T19%3A55%3A27Z&sr=b&sp=r&sig=yW3NauNZ8jWSeXQd%2BEUU4%2BQFoQa9kgbIeIRdcd8ArCU%3D"
 }
