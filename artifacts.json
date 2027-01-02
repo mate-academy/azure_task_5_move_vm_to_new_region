@@ -1,3 +1,4 @@
 {
-  "resourcesTemplate": ""
+  "sourceRegion": "germanywestcentral",
+  "resourcesTemplate": "https://matestorageaccount2026.blob.core.windows.net/task-artifacts/task5/exported-template.json?sv=2025-07-05&se=2027-02-01T16%3A22%3A44Z&sr=b&sp=r&sig=%2FeJgLEuMq7jhP0F%2BKmuCeUWhcBJXIugSTGxx9fWSeXU%3D"
 }
